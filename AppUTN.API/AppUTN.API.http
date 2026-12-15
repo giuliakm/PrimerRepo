@@ -1,0 +1,6 @@
+@AppUTN.API_HostAddress = http://localhost:5147
+
+GET {{AppUTN.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AppUTN.API/AppUTN.API.csproj" />
+  <Project Path="AppUTN.Entidades/AppUTN.Entidades.csproj" />
+</Solution>
